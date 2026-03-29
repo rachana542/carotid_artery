@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Data folders (large files - share separately via Drive/Kaggle etc.)
+data/
+
+# Output folder
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Zip files
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
